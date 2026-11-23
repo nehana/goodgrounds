@@ -1,6 +1,6 @@
 {
-  "fetchedRows": 6906,
-  "businesses": 1097,
+  "fetchedRows": 13771,
+  "businesses": 2178,
   "matched": [
     "Abraço ⇢ ABRACO (81 EAST    7 STREET)",
     "La Cabra ⇢ LA CABRA (284 LAFAYETTE STREET)",
@@ -23,7 +23,21 @@
     "Irving Farm (Upper West Side) ⇢ IRVING FARM (224 WEST   79 STREET)",
     "Remi Flower & Coffee ⇢ REMI FLOWER & COFFEE (906 2 AVENUE)",
     "The Elk ⇢ THE ELK (128 CHARLES STREET)",
-    "Café Grumpy (Chelsea) ⇢ CAFE GRUMPY (435 WEST   31 STREET)"
+    "Café Grumpy (Chelsea) ⇢ CAFE GRUMPY (435 WEST   31 STREET)",
+    "Devoción ⇢ DEVOCION (148 GRAND STREET)",
+    "SEY Coffee ⇢ SEY COFFEE (18 GRATTAN STREET)",
+    "Variety Coffee (Williamsburg) ⇢ VARIETY COFFEE ROASTERS (368 GRAHAM AVENUE)",
+    "Café Grumpy (Greenpoint) ⇢ CAFE GRUMPY (193 MESEROLE AVENUE)",
+    "Odd Fox ⇢ ODD FOX COFFEE (984 MANHATTAN AVENUE)",
+    "Brooklyn Roasting Company ⇢ BROOKLYN ROASTNG COMPANY (1 CLINTON STREET)",
+    "Little Zelda ⇢ LITTLE ZELDA (728 FRANKLIN AVENUE)",
+    "Hungry Ghost (Fort Greene) ⇢ HUNGRY GHOST (781 FULTON STREET)",
+    "Sit & Wonder ⇢ SIT & WONDER (688 WASHINGTON AVENUE)",
+    "Café con Libros ⇢ CAFE CON LIBROS (724 PROSPECT PLACE)",
+    "Sweetleaf ⇢ SWEETLEAF COFFEE ROASTERS (10-93 JACKSON AVENUE)",
+    "Kinship Coffee ⇢ KINSHIP COFFEE ROASTERS (30-14 BROADWAY)",
+    "Milk & Pull ⇢ MILK & PULL (778 SENECA AVENUE)",
+    "Topos Bookstore Café ⇢ TOPOS BOOKSTORE CAFE (788 WOODWARD AVENUE)"
   ],
   "unmatchedCurated": [
     "Caffe Reggio",
@@ -34,40 +48,26 @@
     "Café Lalo",
     "Lenox Coffee",
     "Ralph's Coffee (Fifth Ave)",
-    "Devoción",
-    "SEY Coffee",
     "Sweatshop",
-    "Variety Coffee (Williamsburg)",
-    "Café Grumpy (Greenpoint)",
-    "Odd Fox",
     "Bakeri",
-    "Brooklyn Roasting Company",
     "Burly Coffee",
-    "Little Zelda",
     "Breukelen Coffee House",
     "Café Regular du Nord",
     "Café Beit",
     "Café Erzulie",
     "Antilles Cafe",
     "Apartment Ra'el",
-    "Win Son Bakery",
-    "Hungry Ghost (Fort Greene)",
-    "Sit & Wonder",
-    "Café con Libros",
-    "Sweetleaf",
-    "Kinship Coffee",
-    "Milk & Pull",
-    "Topos Bookstore Café"
+    "Win Son Bakery"
   ],
-  "total": 1129,
+  "total": 2196,
   "reviewed": 54,
-  "chains": 256,
+  "chains": 471,
   "byBoro": {
-    "Manhattan": 1105,
-    "Brooklyn": 20,
-    "Queens": 4,
-    "Bronx": 0,
-    "Staten Island": 0
+    "Manhattan": 1104,
+    "Brooklyn": 612,
+    "Queens": 337,
+    "Bronx": 88,
+    "Staten Island": 55
   },
-  "generatedAt": "2026-11-17T01:26:54.105Z"
+  "generatedAt": "2026-11-23T22:04:07.487Z"
 }
