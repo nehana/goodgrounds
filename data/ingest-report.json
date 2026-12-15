@@ -1,6 +1,6 @@
 {
-  "fetchedRows": 13852,
-  "businesses": 2173,
+  "fetchedRows": 13536,
+  "businesses": 2156,
   "matched": [
     "Abraço ⇢ ABRACO (81 EAST    7 STREET)",
     "La Cabra ⇢ LA CABRA (284 LAFAYETTE STREET)",
@@ -59,15 +59,15 @@
     "Apartment Ra'el",
     "Win Son Bakery"
   ],
-  "total": 2191,
+  "total": 2174,
   "reviewed": 54,
-  "chains": 470,
+  "chains": 469,
   "byBoro": {
-    "Manhattan": 1101,
-    "Brooklyn": 611,
-    "Queens": 335,
-    "Bronx": 88,
-    "Staten Island": 56
+    "Manhattan": 1097,
+    "Brooklyn": 601,
+    "Queens": 332,
+    "Bronx": 87,
+    "Staten Island": 57
   },
-  "generatedAt": "2026-11-30T23:26:14.976Z"
+  "generatedAt": "2026-12-15T07:42:41.014Z"
 }
